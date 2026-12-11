@@ -1,2 +1,2 @@
-# greetmama
-GreetMama.com - Muslim motherhood, baby names, Hijri due date tool and gift guides
+# GreetMama.com
+Muslim motherhood hub: baby names, Hijri due date & Aqeeqah calculator, gift guides.

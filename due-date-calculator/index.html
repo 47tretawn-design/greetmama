@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hijri Due Date &amp; Aqeeqah Calculator | GreetMama</title><meta name="description" content="Work out your due date in the Gregorian and Hijri calendars, your trimester, and the 7th, 14th and 21st-day Aqeeqah dates."><link rel="canonical" href="https://greetmama.com/due-date-calculator/">
+<meta property="og:title" content="Hijri Due Date &amp; Aqeeqah Calculator | GreetMama"><meta property="og:description" content="Work out your due date in the Gregorian and Hijri calendars, your trimester, and the 7th, 14th and 21st-day Aqeeqah dates."><meta property="og:url" content="https://greetmama.com/due-date-calculator/"><meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css"></head><body>
+<header><div class="bar"><a class="logo" href="/">Greet<span>Mama</span></a><button class="menu" aria-label="Menu">☰</button><nav><a href="/baby-names/">Baby Names</a><a href="/due-date-calculator/">Due Date Tool</a><a href="/modest-maternity/">Maternity</a><a href="/halal-postpartum-wellness/">Wellness</a><a href="/islamic-baby-gifts/">Gifts</a><a href="/muslim-kids-apps/">Apps</a><a href="/halal-family-travel/">Travel</a><a href="/ramadan-eid-new-mums/">Ramadan & Eid</a></nav></div></header>
+<main><h1>Hijri due date & Aqeeqah calculator</h1><p>Enter the first day of your last period (LMP) <i>or</i> your due date from your scan. We'll show your due date in the Gregorian and Hijri calendars, how far along you are, and the Sunnah Aqeeqah days.</p>
+<div class="card"><label>First day of last period<input type="date" id="lmp"></label><p style="text-align:center;margin:6px">— or —</p><label>Known due date<input type="date" id="edd"></label><p><button class="btn" id="go">Calculate</button></p></div>
+<div class="res card" id="out"></div>
+<p class="note">Due dates are estimates (Naegele's rule: 280 days from your LMP); only around 1 in 20 babies arrive on the day. Hijri dates use the Umm al-Qura calendar and may differ by a day from your local moon sighting. Many scholars count the day of birth as day one for the Aqeeqah, and practice differs — check with your local imam. This tool is not medical advice; follow your midwife or doctor.</p>
+<script>
+const fmt=(d)=>d.toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'long',year:'numeric'});
+const hij=(d)=>{try{return new Intl.DateTimeFormat('en-GB-u-ca-islamic-umalqura',{day:'numeric',month:'long',year:'numeric'}).format(d)}catch(e){return ''}};
+const add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+document.getElementById('go').onclick=()=>{const L=document.getElementById('lmp').value,E=document.getElementById('edd').value;let edd;
+if(E)edd=new Date(E+'T12:00');else if(L)edd=add(new Date(L+'T12:00'),280);else{alert('Please enter a date');return}
+const lmp=add(edd,-280),now=new Date(),days=Math.floor((now-lmp)/864e5),w=Math.floor(days/7),dd=days%7;
+let tri=days<0?'Not yet pregnant by these dates':w<13?'First trimester':w<27?'Second trimester':w<=42?'Third trimester':'Past due date';
+const o=document.getElementById('out');o.classList.add('show');
+o.innerHTML=`<h2 style="margin-top:0">Estimated due date</h2><p><b>${fmt(edd)}</b><br><span class="ar" style="font-size:1.1rem">${hij(edd)}</span></p>
+<p><b>Today:</b> ${days>=0&&w<=42?w+' weeks '+dd+' days — '+tri:tri}</p>
+<h3>If baby arrives on the due date, the Aqeeqah days would be</h3><table>
+<tr><td>7th day</td><td>${fmt(add(edd,6))}</td><td>${hij(add(edd,6))}</td></tr>
+<tr><td>14th day</td><td>${fmt(add(edd,13))}</td><td>${hij(add(edd,13))}</td></tr>
+<tr><td>21st day</td><td>${fmt(add(edd,20))}</td><td>${hij(add(edd,20))}</td></tr></table>
+<h3>Your next 3 steps</h3><ol><li><a href="/modest-maternity/">Pack your modest hospital bag</a></li><li><a href="/halal-postpartum-wellness/">Plan your postpartum recovery</a></li><li><a href="/islamic-baby-gifts/">Look at Aqeeqah gifts and hampers</a></li></ol>`;};
+</script></main>
+<footer><div class="fwrap"><p><b>GreetMama</b> — thoughtful guidance, halal essentials and meaningful gifts for Muslim motherhood.</p>
+<p><a href="/printables/">Free printables</a> · <a href="/links/">Links</a> · <a href="/affiliate-disclosure/">Affiliate disclosure</a> · <a href="/privacy-policy/">Privacy</a></p>
+<p class="disc" style="color:#cbd5e1">Some links are affiliate links: we may earn a small commission at no extra cost to you. Content is general information, not medical, religious-ruling or financial advice. © 2026 GreetMama.com</p></div></footer>
+<script>document.addEventListener('click',e=>{if(e.target.classList.contains('menu'))document.querySelector('nav').classList.toggle('open')});</script></body></html>
