@@ -5,6 +5,7 @@ P={
 4642175136:(17.99,0,'72242d/9101898563/il_570xN.9101898563_9mkk.jpg',"Eid gift sack with their name","Saco de regalos de Eid con su nombre","كيس هدايا العيد باسم طفلك"),
 4640711960:(21.99,0,'1a0d4b/9043698068/il_570xN.9043698068_j7sk.jpg',"Kids’ Eid Mubarak T-shirt","Camiseta infantil Eid Mubarak","تيشيرت عيد مبارك للأطفال"),
 4640886467:(3.99,1,'7e43cf/9092799313/il_570xN.9092799313_spz0.jpg',"Ramadan countdown with their name","Cuenta atrás de Ramadán con su nombre","تقويم رمضان باسم طفلك"),
+4645782322:(3.99,1,'','Good deeds journal and activity book','Diario de buenas acciones de Ramadán (en inglés)','دفتر الأعمال الطيبة في رمضان (بالإنجليزية)'),
 4640012304:(16.99,0,'a7575a/9038664706/il_570xN.9038664706_1ha6.jpg',"Baby’s First Eid 2027 bodysuit","Body “Baby’s First Eid 2027”","بودي أول عيد للمولود 2027"),
 4636041410:(13.99,0,'4e7d36/9057411237/il_570xN.9057411237_jy1g.jpg',"Eid ornament with their name","Adorno de Eid con su nombre","زينة العيد بالاسم"),
 4645357757:(1.99,1,'40f4a7/9124929647/il_570xN.9124929647_el54.jpg',"Aqiqah card with baby’s name","Tarjeta de Aqiqa con el nombre del bebé","بطاقة عقيقة باسم المولود"),
@@ -19,19 +20,19 @@ P={
 4636038308:(7.99,1,'71b1fc/9057387689/il_570xN.9057387689_pp49.jpg',"5 Eid and Ramadan cards with names","5 tarjetas de Eid y Ramadán con nombres","5 بطاقات عيد ورمضان بالأسماء"),
 4631693627:(1.49,1,'184d50/9024196189/il_570xN.9024196189_ovc8.jpg',"Eid gift labels with names","Etiquetas de regalo de Eid con nombres","ملصقات هدايا العيد بالأسماء"),
 4640011120:(2.99,1,'c25e3a/9038657272/il_570xN.9038657272_ntyg.jpg',"Ramadan and Eid decorations to print","Decoración de Ramadán y Eid para imprimir","زينة رمضان والعيد للطباعة")}
-G=[('kids',[4642175136,4640711960,4640886467]),('baby',[4640012304,4636041410,4645357757]),('mum',[4641623184,4640712116,4631602149,4631596315,4635189946]),('cards',[4630117344,4630118606,4636036435,4636038308,4631693627,4640011120])]
+G=[('kids',[4642175136,4640711960,4640886467,4645782322]),('baby',[4640012304,4636041410,4645357757]),('mum',[4641623184,4640712116,4631602149,4631596315,4635189946]),('cards',[4630117344,4630118606,4636036435,4636038308,4631693627,4640011120])]
 T={
 'en':dict(url='/eid-gifts/',dirn='ltr',title='Eid Gifts 2027: Personalised Presents for Kids, Baby & Mum | GreetMama',desc='Eid gift ideas for 2027, many with their name on: gift sacks, first Eid outfits, mugs, cushions, cards and labels, from £1.49. Eid al-Fitr is expected 9 or 10 March.',h1='Eid gifts for children, baby and mum',
  intro='Eid al-Fitr 2027 is expected on Tuesday 9 or Wednesday 10 March, depending on the moon. Here are presents for the children, for baby’s first Eid, and for the mum who makes it all happen.',
- when='When to order',whent='Printed gifts are made to order, so order by about 20 February to be safe. Cards, labels and other printables with a name are sent to your Etsy messages within 24 hours, so they work right up to the last few days of Ramadan.',
- g=dict(kids=('For children','A sack for their presents, something to wear, and a countdown for the month before.'),baby=('Baby’s first Eid','Keepsakes for the first one, and a card if you are celebrating an Aqiqah too.'),mum=('For mum, grandma and hosts','Easy presents to take with you when you visit.'),cards=('Cards, labels and decorations to print','Add names at home. Handy for a whole class or a big family.')),
+ when='When to order',whent='Printed gifts are made to order, so order by about 20 February to be safe. Cards, labels and other printables with a name are sent to your Etsy messages within 24 hours, so they work right up to the last few days of Ramadan. The good deeds journal downloads straight away.',
+ g=dict(kids=('For children','A sack for their presents, something to wear, and two things to keep them busy in the month before.'),baby=('Baby’s first Eid','Keepsakes for the first one, and a card if you are celebrating an Aqiqah too.'),mum=('For mum, grandma and hosts','Easy presents to take with you when you visit.'),cards=('Cards, labels and decorations to print','Add names at home. Handy for a whole class or a big family.')),
  look='View on Etsy →',dig='£{p} + VAT (£{v} in the UK)',phys='£{p}',
  faqh='Eid gift questions',faq=[('When is Eid al-Fitr 2027?','It is expected on Tuesday 9 or Wednesday 10 March 2027. The exact day is confirmed when the new moon is sighted, and it can differ between countries and mosques.'),('What is Eidi?','Eidi is a gift, often money in an envelope, that older relatives give to children at Eid. Many families add a small present or a card with the child’s name.'),('Do people give presents at Eid al-Adha too?','Many families do. Eid al-Adha 2027 is expected around 16 May. Gifts that say Eid Mubarak suit both Eids.'),('What can I give a new mum at Eid?','Something for her as well as for baby: a mug or cushion with her name, a cooked meal, or an afternoon of childcare.')],
  more='More for Ramadan and Eid',ml=[('/ramadan-eid-new-mums/','Ramadan and Eid for new mums'),('/islamic-baby-gifts/','Aqeeqah and baby gifts'),('/baby-showers-around-the-world/','Baby showers around the world')],
  disc='The items on this page are from our own Etsy shop. Prices checked 21 December 2026; Etsy shows the final price in your currency.',hint='Send this list to family on WhatsApp',wa='Eid gift ideas: https://greetmama.com/eid-gifts/'),
 'es':dict(url='/es/regalos-eid/',dirn='ltr',title='Regalos de Eid 2027 personalizados para niños, bebé y mamá | GreetMama',desc='Ideas de regalos de Eid 2027, muchos con su nombre: sacos de regalos, ropa del primer Eid, tazas, cojines, tarjetas y etiquetas. Eid al-Fitr se espera el 9 o 10 de marzo.',h1='Regalos de Eid para niños, bebé y mamá',
  intro='Se espera que Eid al-Fitr 2027 sea el martes 9 o el miércoles 10 de marzo, según la luna. Aquí tienes regalos para los niños, para el primer Eid del bebé y para mamá.',
- when='Cuándo pedir',whent='Los regalos impresos se hacen por encargo y se envían por correo: pídelos con tiempo, antes de principios de febrero si vives fuera del Reino Unido. Las tarjetas y etiquetas con nombre llegan a tus mensajes de Etsy en 24 horas para imprimir en casa.',
+ when='Cuándo pedir',whent='Los regalos impresos se hacen por encargo y se envían por correo: pídelos con tiempo, antes de principios de febrero si vives fuera del Reino Unido. Las tarjetas y etiquetas con nombre llegan a tus mensajes de Etsy en 24 horas para imprimir en casa. El diario de buenas acciones se descarga al momento.',
  g=dict(kids=('Para los niños','Un saco para sus regalos, algo que ponerse y una cuenta atrás para Ramadán.'),baby=('El primer Eid del bebé','Recuerdos del primer Eid y una tarjeta por si también celebráis la Aqiqa.'),mum=('Para mamá, la abuela y los anfitriones','Regalos fáciles de llevar cuando vas de visita.'),cards=('Tarjetas, etiquetas y decoración para imprimir','Añade los nombres e imprime en casa.')),
  look='Ver en Etsy →',dig='£{p} + impuestos',phys='£{p}',
  faqh='Preguntas sobre regalos de Eid',faq=[('¿Cuándo es Eid al-Fitr 2027?','Se espera el martes 9 o el miércoles 10 de marzo de 2027. El día exacto se confirma con el avistamiento de la luna nueva y puede variar según el país.'),('¿Qué es el Eidi?','Es un regalo, a menudo dinero en un sobre, que los mayores dan a los niños en Eid.'),('¿También se hacen regalos en Eid al-Adha?','Muchas familias sí. Eid al-Adha 2027 se espera alrededor del 16 de mayo.')],
@@ -39,7 +40,7 @@ T={
  disc='Los artículos de esta página son de nuestra propia tienda de Etsy, con textos en inglés o árabe salvo que se indique. Precios revisados el 21 de diciembre de 2026; Etsy muestra el precio final en tu moneda.',hint='Enviar esta lista por WhatsApp',wa='Ideas de regalos de Eid: https://greetmama.com/es/regalos-eid/'),
 'ar':dict(url='/ar/hadaya-al-eid/',dirn='rtl',title='هدايا العيد 2027 بالاسم للأطفال والمولود والأم | GreetMama',desc='أفكار هدايا عيد الفطر 2027، كثير منها بالاسم: أكياس هدايا، ملابس أول عيد، أكواب، وسائد، بطاقات وملصقات. من المتوقع أن يحل العيد في 9 أو 10 مارس.',h1='هدايا العيد للأطفال والمولود والأم',
  intro='من المتوقع أن يحل عيد الفطر 2027 يوم الثلاثاء 9 مارس أو الأربعاء 10 مارس، حسب رؤية الهلال. هنا هدايا للأطفال، ولأول عيد للمولود، وللأم.',
- when='متى تطلبين؟',whent='الهدايا المطبوعة تُصنع حسب الطلب وتُرسل بالبريد، فمن الأفضل طلبها مبكرًا، قبل بداية فبراير إذا كنتِ خارج المملكة المتحدة. أما البطاقات والملصقات بالاسم فتصلك في رسائل Etsy خلال 24 ساعة لتطبعيها في المنزل.',
+ when='متى تطلبين؟',whent='الهدايا المطبوعة تُصنع حسب الطلب وتُرسل بالبريد، فمن الأفضل طلبها مبكرًا، قبل بداية فبراير إذا كنتِ خارج المملكة المتحدة. أما البطاقات والملصقات بالاسم فتصلك في رسائل Etsy خلال 24 ساعة لتطبعيها في المنزل. أما دفتر الأعمال الطيبة فيمكن تنزيله فورًا.',
  g=dict(kids=('للأطفال','كيس لهداياهم، وملابس للعيد، وتقويم لشهر رمضان.'),baby=('أول عيد للمولود','تذكارات لأول عيد، وبطاقة إن كنتم تحتفلون بالعقيقة أيضًا.'),mum=('للأم والجدة وأهل البيت','هدايا سهلة تأخذينها معك في الزيارات.'),cards=('بطاقات وملصقات وزينة للطباعة','أضيفي الأسماء واطبعيها في المنزل.')),
  look='عرض على Etsy ←',dig='£{p} + الضريبة',phys='£{p}',
  faqh='أسئلة عن هدايا العيد',faq=[('متى عيد الفطر 2027؟','من المتوقع أن يكون يوم الثلاثاء 9 مارس أو الأربعاء 10 مارس 2027، ويتأكد اليوم برؤية الهلال، وقد يختلف من بلد إلى آخر.'),('ما هي العيدية؟','هدية يقدمها الكبار للأطفال في العيد، وغالبًا ما تكون نقودًا في ظرف.'),('هل تُقدَّم الهدايا في عيد الأضحى أيضًا؟','كثير من العائلات تفعل ذلك. من المتوقع أن يحل عيد الأضحى 2027 في حدود 16 مايو.')],
@@ -69,7 +70,7 @@ if __name__=='__main__':
     # links from other pages
     def ed(f,a,b):
         s=open(f).read()
-        if b in s: return
+        if b in s or 'eid-gifts/"><h3>' in s and f=='index.html': return
         assert s.count(a)>=1,(f,a);open(f,'w').write(s.replace(a,b,1))
     css=CSS
     f='ramadan-eid-new-mums/index.html';s=open(f).read()
