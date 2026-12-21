@@ -29,7 +29,7 @@ M=f'''<main><h1>Fasting in Ramadan while pregnant or breastfeeding</h1>
 <h2>Common questions</h2>{''.join(f'<h3>{e(q)}</h3><p>{e(a)}</p>' for q,a in FAQ)}
 <h2>Where this comes from</h2><p>The advice on fasting is based on these pages, read on 21 December 2026:</p>{ul(*[f'<a href="{u}" target="_blank" rel="noopener">{e(n)}</a>' for n,u in SRC])}
 <p class="disc">This page is general information. It is not medical advice or a religious ruling, and it has not been reviewed by a doctor or scholar. Your own midwife, GP and scholar come first.</p>
-<h2>More for Ramadan and Eid</h2><p><a href="/ramadan-eid-new-mums/">Ramadan and Eid for new mums</a> · <a href="/eid-gifts/">Eid gifts</a> · <a href="/due-date-calculator/">Hijri due date calculator</a></p></main>'''
+<h2>More for Ramadan and Eid</h2><p><a href="/ramadan-duas/">Ramadan duas</a> · <a href="/ramadan-eid-new-mums/">Ramadan and Eid for new mums</a> · <a href="/eid-gifts/">Eid gifts</a> · <a href="/due-date-calculator/">Hijri due date calculator</a></p></main>'''
 s=open('ramadan-eid-new-mums/index.html').read()
 s=re.sub(r'<title>.*?(?=<link rel="preconnect")',lambda _:f'<title>{e(T)}</title><meta name="description" content="{e(D)}"><link rel="canonical" href="{U}"><meta property="og:title" content="{e(T)}"><meta property="og:description" content="{e(D)}"><meta property="og:url" content="{U}"><meta property="og:type" content="article">\n',s,count=1,flags=re.S)
 s=re.sub(r'<style>.*?</style>','',s,flags=re.S)

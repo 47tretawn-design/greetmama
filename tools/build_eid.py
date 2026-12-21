@@ -6,6 +6,7 @@ P={
 4640711960:(21.99,0,'1a0d4b/9043698068/il_570xN.9043698068_j7sk.jpg',"Kids’ Eid Mubarak T-shirt","Camiseta infantil Eid Mubarak","تيشيرت عيد مبارك للأطفال"),
 4640886467:(3.99,1,'7e43cf/9092799313/il_570xN.9092799313_spz0.jpg',"Ramadan countdown with their name","Cuenta atrás de Ramadán con su nombre","تقويم رمضان باسم طفلك"),
 4645782322:(3.99,1,'','Good deeds journal and activity book','Diario de buenas acciones de Ramadán (en inglés)','دفتر الأعمال الطيبة في رمضان (بالإنجليزية)'),
+4645802101:(2.99,1,'','Ramadan du’a cards','Tarjetas de du’as de Ramadán (árabe e inglés)','بطاقات أدعية رمضان (بالعربية والإنجليزية)'),
 4640012304:(16.99,0,'a7575a/9038664706/il_570xN.9038664706_1ha6.jpg',"Baby’s First Eid 2027 bodysuit","Body “Baby’s First Eid 2027”","بودي أول عيد للمولود 2027"),
 4636041410:(13.99,0,'4e7d36/9057411237/il_570xN.9057411237_jy1g.jpg',"Eid ornament with their name","Adorno de Eid con su nombre","زينة العيد بالاسم"),
 4645357757:(1.99,1,'40f4a7/9124929647/il_570xN.9124929647_el54.jpg',"Aqiqah card with baby’s name","Tarjeta de Aqiqa con el nombre del bebé","بطاقة عقيقة باسم المولود"),
@@ -20,7 +21,7 @@ P={
 4636038308:(7.99,1,'71b1fc/9057387689/il_570xN.9057387689_pp49.jpg',"5 Eid and Ramadan cards with names","5 tarjetas de Eid y Ramadán con nombres","5 بطاقات عيد ورمضان بالأسماء"),
 4631693627:(1.49,1,'184d50/9024196189/il_570xN.9024196189_ovc8.jpg',"Eid gift labels with names","Etiquetas de regalo de Eid con nombres","ملصقات هدايا العيد بالأسماء"),
 4640011120:(2.99,1,'c25e3a/9038657272/il_570xN.9038657272_ntyg.jpg',"Ramadan and Eid decorations to print","Decoración de Ramadán y Eid para imprimir","زينة رمضان والعيد للطباعة")}
-G=[('kids',[4642175136,4640711960,4640886467,4645782322]),('baby',[4640012304,4636041410,4645357757]),('mum',[4641623184,4640712116,4631602149,4631596315,4635189946]),('cards',[4630117344,4630118606,4636036435,4636038308,4631693627,4640011120])]
+G=[('kids',[4642175136,4640711960,4640886467,4645782322]),('baby',[4640012304,4636041410,4645357757]),('mum',[4641623184,4640712116,4631602149,4631596315,4635189946]),('cards',[4630117344,4630118606,4636036435,4636038308,4631693627,4640011120,4645802101])]
 T={
 'en':dict(url='/eid-gifts/',dirn='ltr',title='Eid Gifts 2027: Personalised Presents for Kids, Baby & Mum | GreetMama',desc='Eid gift ideas for 2027, many with their name on: gift sacks, first Eid outfits, mugs, cushions, cards and labels, from £1.49. Eid al-Fitr is expected 9 or 10 March.',h1='Eid gifts for children, baby and mum',
  intro='Eid al-Fitr 2027 is expected on Tuesday 9 or Wednesday 10 March, depending on the moon. Here are presents for the children, for baby’s first Eid, and for the mum who makes it all happen.',
